@@ -369,7 +369,7 @@ def faq_block(qas):
          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qas]}
     return h, s
 
-GUIDE_EMOJI = {"gifts-from-big-sister": "👯", "gifts-for-10-year-old-girls": "🎂", "stocking-stuffers-for-tween-girls": "🧦", "gifts-for-niece": "💅",
+GUIDE_EMOJI = {"gift-exchange-ideas-for-tweens": "🎅", "gifts-from-big-sister": "👯", "gifts-for-10-year-old-girls": "🎂", "stocking-stuffers-for-tween-girls": "🧦", "gifts-for-niece": "💅",
                "valentines-gifts-for-girls": "💌", "screen-free-gifts-for-tween-girls": "📵", "gifts-for-granddaughter": "🧶",
                "sleepover-ideas-for-tween-girls": "🍕",
                "christmas-gifts-for-tween-girls": "🎄", "birthday-gifts-for-tween-girls": "🎈", "gifts-for-8-year-old-girls": "🧸",
@@ -684,7 +684,18 @@ GUIDES = [
    ("A cozy hoodie", "Bonus points if it's one she's borrowed before."), ("A photo strip frame", "For pictures of the two of you."),
    ("A nail art kit", "Do each other's nails on a sister night."), ("A letter from you", "Advice you wish you'd had at her age.")],
   faq=[("What should a big sister get her little sister?", "Something personal that feels like an inside joke: matching items, a 'sister day' coupon, or a fun guided crush journal like Rate My Crush."),
-       ("What's a good gift for a tween little sister?", "Gifts that feel a little grown-up but still fun: a cozy hoodie, a nail art kit, a handwritten letter, or a crush journal she'll laugh about when she's grown.")]),
+       ("What's a good gift for a tween little sister?", "Gifts that feel a little grown-up but still fun: a cozy hoodie, a nail art kit, a handwritten letter, or a crush journal she'll laugh about when she's grown.")]), dict(slug="gift-exchange-ideas-for-tweens", kw="Secret Santa & class gift exchange ideas for tweens",
+  title="Secret Santa & Class Gift Exchange Ideas for Tweens (Ages 8–14)",
+  desc="Gift exchange ideas for tweens: Secret Santa, white elephant and class swap picks that work for almost any 8–14 year old, including a funny crush journal.",
+  intro="Class swaps, team parties and cousin Secret Santa all have the same problem: a gift for a tween you might barely know. These ideas are fun, small and easy to wrap, and they work for almost anyone in the 8–14 crowd.",
+  angle="It's a crowd-pleaser for a gift swap: funny, screen-free and a little bit of a conversation starter when it gets opened in front of everyone.",
+  items=[("A crush journal", "A guided journal with a 10-category scorecard. Gets a laugh when it's opened."), ("A cozy pair of slipper socks", "The one time socks are allowed."),
+   ("A card or party game", "Something the whole group can play right away."), ("A mini craft kit", "Friendship bracelets, beads or sticker art."),
+   ("A fun water bottle", "With a few stickers to decorate it."), ("A puzzle or brain teaser", "Small, screen-free and surprisingly addictive."),
+   ("A cute notebook and pens", "Always useful, never wasted."), ("A hot cocoa kit", "Cocoa mix, a mug and marshmallows."),
+   ("A hair accessory set", "Scrunchies and clips in a little pouch."), ("A paperback book", "A fun read for winter break.")],
+  faq=[("What is a good gift exchange gift for a tween?", "Small, fun and easy to share: a card game, a mini craft kit, a cozy pair of socks, or a funny guided crush journal like Rate My Crush."),
+       ("What do you get a tween you don't know well?", "Pick something most kids ages 8–14 enjoy: a game, a craft kit, a notebook, a cocoa kit, or a crush journal that's fun to open in front of friends.")]),
 ]
 
 
