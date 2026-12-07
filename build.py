@@ -369,7 +369,7 @@ def faq_block(qas):
          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qas]}
     return h, s
 
-GUIDE_EMOJI = {"gift-exchange-ideas-for-tweens": "🎅", "gifts-from-big-sister": "👯", "gifts-for-10-year-old-girls": "🎂", "stocking-stuffers-for-tween-girls": "🧦", "gifts-for-niece": "💅",
+GUIDE_EMOJI = {"gifts-for-13-year-old-girls": "🌟", "gift-exchange-ideas-for-tweens": "🎅", "gifts-from-big-sister": "👯", "gifts-for-10-year-old-girls": "🎂", "stocking-stuffers-for-tween-girls": "🧦", "gifts-for-niece": "💅",
                "valentines-gifts-for-girls": "💌", "screen-free-gifts-for-tween-girls": "📵", "gifts-for-granddaughter": "🧶",
                "sleepover-ideas-for-tween-girls": "🍕",
                "christmas-gifts-for-tween-girls": "🎄", "birthday-gifts-for-tween-girls": "🎈", "gifts-for-8-year-old-girls": "🧸",
@@ -696,6 +696,18 @@ GUIDES = [
    ("A hair accessory set", "Scrunchies and clips in a little pouch."), ("A paperback book", "A fun read for winter break.")],
   faq=[("What is a good gift exchange gift for a tween?", "Small, fun and easy to share: a card game, a mini craft kit, a cozy pair of socks, or a funny guided crush journal like Rate My Crush."),
        ("What do you get a tween you don't know well?", "Pick something most kids ages 8–14 enjoy: a game, a craft kit, a notebook, a cocoa kit, or a crush journal that's fun to open in front of friends.")]),
+ dict(slug="gifts-for-13-year-old-girls", kw="Gifts for a 13 year old girl",
+  title="Gifts for a 13 Year Old Girl: Fun Ideas for a Brand-New Teen",
+  desc="Gift ideas for a 13 year old girl that feel grown-up without trying too hard: cozy, creative and screen-free picks, including a funny crush journal.",
+  intro="Thirteen is a big birthday and a tricky age to shop for: too old for toys, not quite ready for everything grown-up. These ideas land in the sweet spot, with a few that will still make her laugh years from now.",
+  angle="It fits a brand-new teen: funny, a little grown-up, and a keepsake she'll laugh about when she's older. The journal is made for ages 7–14, so 13 is right in range.",
+  items=[("A crush journal", "A guided journal with a 10-category scorecard and a Crush Level heart meter. Funny now, priceless later."), ("A skincare starter set", "Gentle basics in a cute pouch."),
+   ("A cozy oversized hoodie", "The wardrobe item she'll actually live in."), ("A polaroid-style photo album", "For pictures with her friends."),
+   ("A room decor upgrade", "String lights, a small plant or a fun poster."), ("A journal and good pens", "For lists, doodles and big thoughts."),
+   ("A craft or DIY kit", "Embroidery, jewelry making or a paint-by-number."), ("A board or card game", "Something she can play with friends at sleepovers."),
+   ("Concert or movie tickets", "An outing with you or her friends."), ("A letter from you", "What you hope her teen years feel like.")],
+  faq=[("What do you get a 13 year old girl for her birthday?", "Gifts that feel a little grown-up but still fun: a skincare starter set, a cozy hoodie, room decor, an outing, or a funny guided crush journal like Rate My Crush."),
+       ("Is a crush journal good for a 13 year old?", "Rate My Crush is made for ages 7–14, so 13 is right in range. It has 100 guided pages, a 10-category scorecard with 50 stars per crush, and a Crush Level meter, in Playful, Moody or Floral.")]),
 ]
 
 
